@@ -200,7 +200,7 @@ class Game:
                 
                 # 速度变化机制：每吃一定数量食物后加速
                 self.speed_counter += 1
-                if self.speed_counter >= 5 and self.current_speed < Config.MAX_SPEED:
+                if self.speed_counter >= Config.SPEED_INCREASE_INTERVAL and self.current_speed < Config.MAX_SPEED:
                     self.current_speed += Config.SPEED_INCREMENT
                     self.speed_counter = 0
             
